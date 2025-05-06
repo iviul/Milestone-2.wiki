@@ -35,5 +35,5 @@ The infrastructure includes the following high-level components across both clou
 * VPC with subnets in selected regions/zones
 
 
-Terraform uses provider-specific modules, and all state management is handled remotely via backend.tf files.
+Terraform uses provider-specific modules, and all state management is handled remotely with **backend.tf files.**
 
