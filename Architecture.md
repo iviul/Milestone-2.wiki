@@ -1,6 +1,6 @@
 The infrastructure includes the following high-level components across both cloud providers:
 
-## Common Components
+### Common Components
 
 * VPC (Virtual Private Cloud) / Networking setup
 
@@ -12,7 +12,7 @@ The infrastructure includes the following high-level components across both clou
 
 * Storage (Buckets on GCP and S3 on AWS)
 
-## Google Cloud Platform (GCP)
+### Google Cloud Platform (GCP)
 
 * Google Cloud Storage bucket for Terraform state
 
@@ -22,7 +22,7 @@ The infrastructure includes the following high-level components across both clou
 
 * VPC with subnets in selected regions/zones
 
-## Amazon Web Services (AWS)
+### Amazon Web Services (AWS)
 
 * S3 bucket for Terraform state
 
