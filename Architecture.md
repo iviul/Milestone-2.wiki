@@ -12,6 +12,8 @@ The infrastructure includes the following high-level components across both clou
 
 * Storage (Buckets on GCP and S3 on AWS)
 
+* Cloud SQL for GCP, RDS for AWS
+
 ### Google Cloud Platform (GCP)
 
 * Google Cloud Storage bucket for Terraform state
@@ -31,4 +33,7 @@ The infrastructure includes the following high-level components across both clou
 * EC2 instance(s)
 
 * VPC with subnets in selected regions/zones
+
+
+Terraform uses provider-specific modules, and all state management is handled remotely via backend.tf files.
 
