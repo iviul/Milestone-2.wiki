@@ -20,7 +20,7 @@ The infrastructure includes the following high-level components across both clou
 
 * Service account with required permissions (no root)
 
-* Compute Engine instance(s)
+* Compute Engine instances
 
 * VPC with subnets in selected regions/zones
 
@@ -30,7 +30,7 @@ The infrastructure includes the following high-level components across both clou
 
 * IAM user with limited access (no root)
 
-* EC2 instance(s)
+* EC2 instance
 
 * VPC with subnets in selected regions/zones
 
