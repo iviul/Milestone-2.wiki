@@ -8,24 +8,34 @@ Each environment has its own terraform.tfvars file to provide cloud-specific var
 
 The Terraform configuration does not use root credentials. Instead, it uses dedicated service accounts or IAM users with limited and specific permissions, aligned to the principle of least privilege.
 
+
+***
+
+
 ## Step by Step Guide
 
 **1. Go to the desired directory**
+
 cd directory name
 
 **2. Initialize Terraform**
+
 terraform init
 
 **3. Validate variables**
+
 terraform validate
 
 **4. Review the deployment plan**
+
 terraform plan -var-file="terraform.tfvars" -out=tfplan
 
 **5. Apply changes**
+
 terraform apply tfplan
 
 **6. Release infrastructure if necessary**
+
 terraform destroy -var-file="terraform.tfvars"
 
 
